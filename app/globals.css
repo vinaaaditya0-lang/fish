@@ -1,0 +1,203 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #fafafa;
+  padding: 20px;
+}
+
+.phoneMockup {
+  margin-right: 30px;
+}
+
+.phoneImage {
+  max-width: 100%;
+  height: auto;
+}
+
+.loginSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loginBox {
+  background-color: #fff;
+  border: 1px solid #dbdbdb;
+  padding: 40px 40px 20px;
+  width: 350px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.logo {
+  font-family: "Lobster", cursive;
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+  background-color: #fafafa;
+  border: 1px solid #dbdbdb;
+  border-radius: 3px;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #a0a0a0;
+}
+
+.error {
+  color: #ed4956;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.loginButton {
+  background-color: #0095f6;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.loginButton:hover {
+  background-color: #007dc6;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0;
+  color: #8e8e8e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #dbdbdb;
+  margin: 0 10px;
+}
+
+.facebookButton {
+  background: none;
+  border: none;
+  color: #385185;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.facebookIcon {
+  font-family: "Arial", sans-serif;
+  font-weight: bold;
+  font-size: 16px;
+  margin-right: 8px;
+}
+
+.forgotPassword {
+  color: #00376b;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.forgotPassword:hover {
+  text-decoration: underline;
+}
+
+.signupBox {
+  background-color: #fff;
+  border: 1px solid #dbdbdb;
+  padding: 20px;
+  width: 350px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.signupLink {
+  color: #0095f6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signupLink:hover {
+  text-decoration: underline;
+}
+
+.appStoreSection {
+  text-align: center;
+}
+
+.appStoreSection p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.appStoreButtons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+@media (max-width: 875px) {
+  .phoneMockup {
+    display: none;
+  }
+
+  .loginBox,
+  .signupBox {
+    width: 100%;
+    max-width: 350px;
+  }
+}
